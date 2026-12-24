@@ -8,6 +8,12 @@ Built around deterministic calculations, explicit assumptions and hand-checkable
 
 Portfolio Risk X-Ray is a small, deliberately scoped analysis tool. It is not a complete institutional risk engine.
 
+## Offline agent workflow
+
+Prefer an agent-guided workflow? [MEEM Portfolio Risk X-Ray — Offline](https://agensi.io/skills/meem-portfolio-risk-x-ray-offline) packages this public MIT-licensed calculation engine with a self-contained delivery helper, input guidance and a synthetic worked example. Available on Agensi for **US$7.99 one-time**.
+
+The public code here remains available under its existing MIT licence. The offline edition requires local Python, pandas and your own authorised CSV; no market-data feed is included. Weighted daily volatility exposure is not portfolio volatility and does not model correlations.
+
 ## At a glance
 
 - Python 3.11+
